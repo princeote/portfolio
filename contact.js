@@ -1,2 +1,2 @@
-// Prince: put your email between the quotes and save. The page shows a "Write to me" button once it's there.
-window.EMAIL = ''
+// The page shows a "Write to me" button with this address.
+window.EMAIL = 'princeote12@gmail.com'
