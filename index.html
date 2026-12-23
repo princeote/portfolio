@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Prince Otegbulu</title>
 <meta name="description" content="High school researcher at the California Academy of Mathematics and Science. Molecular simulation software, ALS research, hospice volunteering and two varsity sports.">
-<meta name="theme-color" content="#f5f7fc">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Prince Otegbulu"><meta property="og:type" content="website">
-<meta property="og:description" content="I help build software that shows how molecules move. Research, service, sports and the people I do it all with.">
+<meta property="og:description" content="I help build software that shows how molecules move. Research, service, sports and my résumé.">
 <meta property="og:url" content="https://princeote.github.io/portfolio/"><meta property="og:image" content="https://princeote.github.io/portfolio/images/card.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,21 +15,21 @@
 <a class="skip" href="#research">Skip to research</a>
 <header class="bar">
  <a class="name" href="#top">Prince Otegbulu</a>
- <nav aria-label="On this page"><a href="#research">Research</a><a href="#service">Service</a><a href="#sports">Sports</a><a href="#people">People</a><a href="#resume">Résumé</a><a class="ask" href="#contact">Contact</a></nav>
+ <nav aria-label="On this page"><a href="#research">Research</a><a href="#service">Service</a><a href="#sports">Sports</a><a href="#resume">Résumé</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main id="top">
 <section class="hero">
+ <h1 id="name"><span class="sr">Prince Otegbulu</span><span aria-hidden="true"><b>Prince</b> <b>Otegbulu</b></span></h1>
  <div class="hello">
-  <h1>Prince Otegbulu</h1>
   <p class="lead">I help build software that shows how molecules move. One day I want to use that work to treat diseases of the brain.</p>
-  <p>I’m a junior at the California Academy of Mathematics and Science.</p>
-  <p class="go"><a class="btn" href="#short">The 30-second version</a><a class="btn plain" href="#resume">Résumé</a></p>
+  <div><p>I’m a junior at the California Academy of Mathematics and Science.</p>
+  <p class="go"><a class="btn" href="#short">The 30-second version</a><a class="btn plain" href="#resume">Résumé</a></p></div>
  </div>
  <figure class="moment">
-  <canvas id="chain" width="900" height="620" role="img" aria-label="A small chain of beads folding and unfolding"></canvas>
-  <div class="trace"><canvas id="graph" width="900" height="170" aria-hidden="true"></canvas><input id="scrub" type="range" min="0" max="1" step="1" value="0" aria-label="Pick a moment in the simulation"></div>
-  <figcaption><strong id="when">Drag the graph.</strong> Every point on it is a moment, and the molecule jumps to it. <span>I worked on this in FastMDXplora: click a point on a chart and it opens the exact frame it came from. This is a small version with a made-up molecule.</span></figcaption>
+  <div class="stage"><canvas id="chain" role="img" aria-label="A small chain of beads folding and unfolding above a line that shows how stretched out it is"></canvas>
+   <div class="trace"><span aria-hidden="true">Stretched out</span><span aria-hidden="true">Folded up</span><input id="scrub" type="range" min="0" max="1" step="1" value="0" aria-label="Pick a moment in the simulation"></div></div>
+  <figcaption><button class="btn plain small" id="play" type="button" hidden>Pause</button><p><strong id="when">Drag the graph.</strong> Every point on it is a moment, and the molecule jumps to it. <span>I worked on this in FastMDXplora: click a point on a chart and it opens the exact frame it came from. This is a small version with a made-up molecule.</span></p></figcaption>
  </figure>
 </section>
 
@@ -44,47 +44,49 @@
 </section>
 
 <section id="research" aria-labelledby="researchT">
- <h2 id="researchT">Research</h2>
  <article id="als" class="case">
-  <div class="split">
+  <div class="open">
+   <h2 id="researchT">Research</h2>
    <div>
-    <h3 class="ask">Can spinal fluid hint at how fast ALS will move?</h3>
-    <p class="lead">ALS takes away a person’s ability to move. For some people that happens quickly, and for others it’s slower. It’s hard to know which it will be.</p>
-    <p>So I looked for a clue in the proteins around the brain and spinal cord. I designed the analysis, wrote the code, ran the statistics and wrote the paper on my own, using measurements from <a href="https://doi.org/10.3389/fnins.2021.642324" target="_blank" rel="noreferrer noopener">a published study</a>.</p>
-    <p><a class="link" href="https://github.com/princeote/als-csf-progression-biomarker-analysis" target="_blank" rel="noreferrer noopener">The code, the paper and every result</a></p>
+    <h3 class="big">Can spinal fluid hint at how fast ALS will move?</h3>
+    <div class="pair">
+     <p class="lead">ALS takes away a person’s ability to move. For some people that happens quickly, and for others it’s slower. It’s hard to know which it will be.</p>
+     <div><p>So I looked for a clue in the proteins around the brain and spinal cord. I designed the analysis, wrote the code, ran the statistics and wrote the paper on my own, using measurements from <a href="https://doi.org/10.3389/fnins.2021.642324" target="_blank" rel="noreferrer noopener">a published study</a>.</p>
+     <p><a class="link" href="https://github.com/princeote/als-csf-progression-biomarker-analysis" target="_blank" rel="noreferrer noopener">The code, the paper and every result</a></p></div>
+    </div>
    </div>
-   <figure class="folk" role="img" aria-label="43 people with ALS: 10 declined fast, 11 were in between, and 22 declined slowly">
-    <div data-n="10" class="fast"><p><b>10</b> declined fast</p></div><div data-n="11" class="mid"><p><b>11</b> in between</p></div><div data-n="22" class="slow"><p><b>22</b> declined slowly</p></div>
-    <figcaption>43 people. I compared the fast and slow groups, then checked what I found against everybody.</figcaption>
-   </figure>
   </div>
+  <figure class="everyone">
+   <div class="folk" role="img" aria-label="43 people with ALS: 10 declined fast, 11 were in between, and 22 declined slowly"><div data-n="10" class="fast"><p><b>10</b> declined fast</p></div><div data-n="11" class="mid"><p><b>11</b> in between</p></div><div data-n="22" class="slow"><p><b>22</b> declined slowly</p></div></div>
+   <figcaption>43 people. I compared the fast and slow groups, then checked what I found against everybody.</figcaption>
+  </figure>
 
-  <section class="step" aria-labelledby="screenT">
+  <section class="screen" aria-labelledby="screenT">
    <div class="words"><h3 id="screenT">I started with 793 proteins</h3>
-    <p>Each dot is one. The further it sits from the middle, the bigger the difference between people who declined fast and people who declined slowly. The higher it sits, the harder it is to blame on luck.</p>
-    <p>If I could follow only one, it would be CHIT1. It has the biggest difference, the model ranked it first, and across all 43 people it rises with the exact rate of decline.</p></div>
+    <p>Each dot is one. The further it sits from the middle, the bigger the difference between people who declined fast and people who declined slowly. The higher it sits, the harder it is to blame on luck.</p></div>
    <figure>
     <ul class="legend"><li class="fast">Higher in fast progressors</li><li class="slow">Lower in fast progressors</li><li class="none">Didn’t make it</li></ul>
-    <div id="volcano" class="plot"></div>
-    <div class="bars"><label>Smallest difference to keep <output id="dOut"></output><input id="dBar" type="range" min="0" max="1.1" step="0.05" value="0.8"></label><label>Cutoff for chance <output id="pOut"></output><input id="pBar" type="range" min="0" max="5" step="1" value="3"></label></div>
-    <p class="said" id="passed" aria-live="polite"></p><button class="btn plain small" id="mine" type="button" hidden>Back to my settings</button>
+    <div id="volcano" class="plot"><p>The chart needs JavaScript. <a href="https://github.com/princeote/als-csf-progression-biomarker-analysis/blob/main/results/PROTEIN_SCREENING_AUTHENTIC_793.csv">All 793 are in the full table on GitHub.</a></p></div>
+    <div class="under">
+     <div><div class="bars"><label for="dBar">Smallest difference to keep <output id="dOut"></output><input id="dBar" type="range" min="0" max="1.1" step="0.05" value="0.8"></label><label for="pBar">Cutoff for chance <output id="pOut"></output><input id="pBar" type="range" min="0" max="5" step="1" value="3"></label></div>
+     <p class="said" id="passed" aria-live="polite"></p><button class="btn plain small" id="mine" type="button" hidden>Back to my settings</button></div>
+     <p>If I could follow only one, it would be CHIT1. It has the biggest difference, the model ranked it first, and across all 43 people it rises with the exact rate of decline.</p>
+    </div>
     <details><summary>See the 22 as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="The 22 proteins"><table id="found"><thead><tr><th scope="col">Protein</th><th scope="col">Difference</th><th scope="col">p</th><th scope="col">Link with rate of decline</th><th scope="col">Used in</th></tr></thead><tbody></tbody></table></div><p class="fine">Difference is Cohen’s d, fast minus slow. The link is a Spearman correlation across all 43 people. All 793 are in <a href="https://github.com/princeote/als-csf-progression-biomarker-analysis/blob/main/results/PROTEIN_SCREENING_AUTHENTIC_793.csv" target="_blank" rel="noreferrer noopener">the full table on GitHub</a>.</p></details>
    </figure>
   </section>
 
-  <section class="step" aria-labelledby="panelT">
+  <section class="panel" aria-labelledby="panelT">
    <div class="words"><h3 id="panelT">Five proteins did better than ten</h3>
     <p>A model ranked the 22. I tested the top 5, 7 and 10, along with each person’s age and sex. The model learned from most of the group, then guessed the rest: fast or slow? I ran the whole thing ten times.</p>
     <fieldset class="pick"><legend>How many proteins?</legend><label><input type="radio" name="panel" value="5" checked><span>5</span></label><label><input type="radio" name="panel" value="7"><span>7</span></label><label><input type="radio" name="panel" value="10"><span>10</span></label></fieldset>
     <p class="fine" id="inPanel" aria-live="polite"></p></div>
-   <figure>
-    <div class="folk guess" id="guess" role="img"></div><p class="fine">Filled in means the model guessed right. Hollow means it missed.</p>
-    <div id="strip" class="plot"></div><p class="fine">Each dot is one of the ten runs. The score is how often the model ranks a fast progressor above a slow one.</p>
-   </figure>
+   <figure class="runs"><div id="strip" class="plot"></div><p class="fine">Each dot is one of the ten runs. The score is how often the model ranks a fast progressor above a slow one.</p></figure>
+   <figure class="everyone"><div class="folk" id="guess" role="img"></div><p class="fine">Filled in means the model guessed right. Hollow means it missed.</p></figure>
   </section>
 
   <section class="doubt" aria-labelledby="doubtT">
-   <h3 id="doubtT">Why I don’t fully trust these numbers yet</h3>
+   <h3 id="doubtT" class="big">Why I don’t fully trust these numbers yet</h3>
    <dl>
     <div><dt>I picked the proteins with all the data</dt><dd>I chose them using all 32 fast and slow progressors, before holding anyone back from the model. So the scores are probably too good.</dd></div>
     <div><dt>It’s a small group</dt><dd>With ten fast progressors, getting one more person right moves that score by ten points.</dd></div>
@@ -94,7 +96,8 @@
    <p class="lead">What would settle it: a new group of people, the proteins fixed ahead of time, and a prediction made before the decline happens.</p>
   </section>
 
-  <div class="split flip prizes">
+  <div class="prizes">
+   <img class="whole" src="images/suit.webp" width="900" height="1200" loading="lazy" alt="Prince in a grey suit on a red carpet, hands together, in front of a Los Angeles County Science and Engineering Fair backdrop">
    <div><h3>Awards</h3>
    <ul class="won">
     <li><b>National finalist</b> Neuroscience Research Prize, American Academy of Neurology, 2026</li>
@@ -102,85 +105,77 @@
     <li><b>Second place</b> Applied Computer Science, Life Sciences, Los Angeles County Science and Engineering Fair, 2026, with an Office of Naval Research special award</li>
     <li><b>State fair</b> California Science and Engineering Fair at Cal Lutheran, 2026</li>
    </ul></div>
-   <img class="whole" src="images/suit.webp" width="900" height="1200" loading="lazy" alt="Prince in a grey suit on a red carpet, hands together, in front of a Los Angeles County Science and Engineering Fair backdrop">
   </div>
  </article>
- <article id="tool" class="split">
-  <div>
-   <h3>Making molecular simulations easier to explore</h3>
-   <p>FastMDXplora is open-source software that sets up, runs and analyzes simulations of how proteins move. I’m a research assistant on it with Dr. Aina in the AAI Research Lab at Cal State Dominguez Hills.</p>
-   <p>When I started, the dashboard could only show a run somebody had already started by typing commands. Now a researcher can set one up, launch it, stop it and look inside it without typing any.</p>
-   <p><a class="link" href="https://github.com/aai-research-lab/FastMDXplora" target="_blank" rel="noreferrer noopener">See the project on GitHub</a></p>
+
+ <article id="tool" class="tool">
+  <h3 class="big">Making molecular simulations easier to explore</h3>
+  <div class="pair">
+   <div>
+    <p>FastMDXplora is open-source software that sets up, runs and analyzes simulations of how proteins move. I’m a research assistant on it with Dr. Aina in the AAI Research Lab at Cal State Dominguez Hills.</p>
+    <p>When I started, the dashboard could only show a run somebody had already started by typing commands. Now a researcher can set one up, launch it, stop it and look inside it without typing any.</p>
+    <p><a class="link" href="https://github.com/aai-research-lab/FastMDXplora" target="_blank" rel="noreferrer noopener">See the project on GitHub</a></p>
+   </div>
+   <img src="images/talk.webp" width="1206" height="804" loading="lazy" alt="Prince with a laptop, listening while a professor explains something">
   </div>
-  <img src="images/talk.webp" width="1206" height="804" loading="lazy" alt="Prince with a laptop, listening while a professor explains something">
+  <figure class="shot"><picture><source media="(max-width:700px)" srcset="images/viewer-small.webp" width="960" height="820"><img src="images/viewer.webp" width="1592" height="1093" loading="lazy" alt="The FastMDXplora viewer. A protein drawn as balls and sticks fills the middle, with playback controls under it and details about the atom you clicked beside it."></picture><figcaption>The viewer in my October build, playing a small protein called 1L2Y.</figcaption></figure>
+  <div class="built">
+   <div><h3>What I built that’s in the software today</h3>
+   <ul class="did">
+    <li><b>Start a simulation without typing a command</b>Fill in a form, it checks your settings, and you press start.</li>
+    <li><b>Watch the molecule move</b>A 3D viewer with play, pause and a slider, even while the simulation is still running.</li>
+    <li><b>Go from a chart to the exact moment</b>Click a strange-looking point, and the molecule opens the way it was right then.</li>
+    <li><b>Look closer at part of a chart</b>Zoom into a stretch of time, save just that piece, or step through it with only a keyboard.</li>
+    <li><b>Leave yourself a note</b>Save what you’re looking at with a note on it, and come back to the same view later.</li>
+   </ul></div>
+   <div><h3>Built, and waiting for the team to review</h3>
+   <ul class="did">
+    <li><b>Compare simulations on one shared map</b>Before, each one got its own map, and you couldn’t tell if two runs ever reached the same shape.</li>
+    <li><b>A warning when a piece of protein gets moved</b>Tidying up the data could shift a whole chain without telling anyone.</li>
+    <li><b>Distances that stay right when two chains share a name</b>One of them used to get dropped.</li>
+   </ul>
+   <p class="fine">A labmate built the first dashboard, and mine grew from it. Dr. Aina runs the project and rebuilt parts of my work to fit, with me as co-author on those changes. I’m fourth author on the lab’s preprint.</p></div>
+  </div>
  </article>
- <figure class="shot"><picture><source media="(max-width:700px)" srcset="images/viewer-small.webp" width="960" height="820"><img src="images/viewer.webp" width="1592" height="1093" loading="lazy" alt="The FastMDXplora viewer. A protein drawn as balls and sticks fills the middle, with playback controls under it and details about the atom you clicked beside it."></picture><figcaption>The viewer in my October build, playing a small protein called 1L2Y.</figcaption></figure>
- <div class="built">
-  <div><h3>What I built that’s in the software today</h3>
-  <ul class="did">
-   <li><b>Start a simulation without typing a command</b>Fill in a form, it checks your settings, and you press start.</li>
-   <li><b>Watch the molecule move</b>A 3D viewer with play, pause and a slider, even while the simulation is still running.</li>
-   <li><b>Go from a chart to the exact moment</b>Click a strange-looking point, and the molecule opens the way it was right then.</li>
-   <li><b>Look closer at part of a chart</b>Zoom into a stretch of time, save just that piece, or step through it with only a keyboard.</li>
-   <li><b>Leave yourself a note</b>Save what you’re looking at with a note on it, and come back to the same view later.</li>
-  </ul></div>
-  <div><h3>Built, and waiting for the team to review</h3>
-  <ul class="did">
-   <li><b>Compare simulations on one shared map</b>Before, each one got its own map, and you couldn’t tell if two runs ever reached the same shape.</li>
-   <li><b>A warning when a piece of protein gets moved</b>Tidying up the data could shift a whole chain without telling anyone.</li>
-   <li><b>Distances that stay right when two chains share a name</b>One of them used to get dropped.</li>
-  </ul>
-  <p class="fine">A labmate built the first dashboard, and mine grew from it. Dr. Aina runs the project and rebuilt parts of my work to fit, with me as co-author on those changes. I’m fourth author on the lab’s preprint.</p></div>
- </div>
 </section>
 
-<section id="service" class="dark" aria-labelledby="serviceT">
- <h2 id="serviceT">Service</h2>
- <div class="hours">
-  <div id="dots" role="img" aria-label="One hundred and fifty dots, one for each hour"></div>
-  <div><h3>One dot is one hour</h3>
-   <p>I’m a ProActive Caller with VITAS Healthcare. Every week I call people who are caring for someone in hospice and check in on them. So far that’s more than 150 hours.</p></div>
+<section id="service" aria-labelledby="serviceT">
+ <div class="open">
+  <h2 id="serviceT">Service</h2>
+  <div><h3 class="big">One loop is one hour</h3>
+  <p class="lead">I’m a ProActive Caller with VITAS Healthcare. Every week I call people who are caring for someone in hospice and check in on them. So far that’s more than 150 hours.</p></div>
  </div>
- <div class="two">
-  <div><h3>Clear View</h3><p>I spend time with nursing home residents. We play cards, do puzzles or put a movie on.</p></div>
+ <div id="cord" role="img" aria-label="A phone cord with one hundred and fifty loops, one for each hour"></div>
+ <div class="acts">
   <div><h3>Fifty bags</h3><p>As outreach commissioner for Faith &amp; Fellowship, I led a drive that put together 50 donation bags for Long Beach Memorial Hospital.</p></div>
+  <div><h3>Clear View</h3><p>I spend time with nursing home residents. We play cards, do puzzles or put a movie on.</p></div>
+  <div><h3>Gardena Youth Commission</h3><p>Commissioner since 2025. I co-presented ideas for getting more teens to city events, and helped add mental health stations to the Boys to Men event.</p></div>
+  <div><h3>STEM Research Club</h3><p>We’ve reached 40 members. As publicity officer I helped grow our following from 80 to 140, so more students could find their way into research.</p></div>
  </div>
 </section>
 
 <section id="sports" aria-labelledby="sportsT">
+ <svg class="floor" viewBox="0 0 84 50" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <!-- Both courts at their real size, in feet, painted on one gym floor. -->
+  <g class="hoop"><path d="M0 0H84V50H0ZM42 0V50"/><circle cx="42" cy="25" r="6"/><path id="end" d="M0 19H19V31H0M19 19a6 6 0 0 1 0 12M0 5.250H5.250A19.750 19.750 0 0 1 5.250 44.750H0M4 22V28"/><circle cx="5.250" cy="25" r=".75"/><use href="#end" transform="matrix(-1 0 0 1 84 0)"/><circle cx="78.750" cy="25" r=".75"/></g>
+  <g class="net"><path d="M12.500 10.250H71.500V39.750H12.500ZM32.160 10.250V39.750M51.840 10.250V39.750"/></g>
+ </svg>
  <h2 id="sportsT">Sports</h2>
- <div class="split">
-  <div>
-   <h3>Basketball, No. 11</h3><p>Small forward and captain. All-Coastal League First Team, 2026. We’ve raised about $1,000 for the team over two years.</p>
-   <h3>Volleyball</h3><p>Outside hitter and middle blocker. All-Coastal League First Team, 2026. Our 2024–25 team won the Coastal League and the CIF Southern Section Division 9 championship.</p>
-  </div>
-  <img src="images/dunk.webp" width="1300" height="1136" loading="lazy" alt="Prince in the air at the rim, about to dunk">
+ <div class="games">
+  <article class="ball"><img src="images/dunk.webp" width="1300" height="1136" loading="lazy" alt="Prince in the air at the rim, about to dunk"><div><h3>Basketball, No. 11</h3><p>Small forward and captain. All-Coastal League First Team, 2026. We’ve raised about $1,000 for the team over two years.</p></div></article>
+  <article class="volley"><img src="images/huddle.webp" width="1300" height="955" loading="lazy" alt="Five teammates in black with their arms around each other"><div><h3>Volleyball</h3><p>Outside hitter and middle blocker. All-Coastal League First Team, 2026. Our 2024–25 team won the Coastal League and the CIF Southern Section Division 9 championship.</p></div></article>
  </div>
-</section>
-
-<section id="people" class="paper" aria-labelledby="peopleT">
- <h2 id="peopleT">People</h2>
- <div class="split">
-  <img src="images/huddle.webp" width="1300" height="955" loading="lazy" alt="Five teammates in black with their arms around each other">
-  <div><h3>Meeting people</h3><p>I love meeting people. My favorite conversations start with somebody saying something ridiculous and end with us talking about what we want to do with our lives.</p><p>I’m Nigerian, and it’s one of the first things I want you to know about me.</p></div>
- </div>
- <div class="two lift">
-  <div><h3>Gardena Youth Commission</h3><p>Commissioner since 2025. I co-presented ideas for getting more teens to city events, and helped add mental health stations to the Boys to Men event.</p></div>
-  <div><h3>STEM Research Club</h3><p>We’ve reached 40 members. As publicity officer I helped grow our following from 80 to 140, so more students could find their way into research.</p></div>
- </div>
- <dl class="sides"><div><dt>A verse I keep coming back to</dt><dd>“For to me, to live is Christ and to die is gain.” <span>Philippians 1:21, NIV</span></dd></div></dl>
- <h3 class="four">Four characters from Hunter × Hunter, my favorite show</h3>
- <dl class="sides"><div><dt>Leorio</dt><dd>My favorite. He wants to be a doctor. He isn’t the most talented, but he still makes it work.</dd></div><div><dt>Gon</dt><dd>He makes a friend pretty much everywhere he goes. I love meeting people too.</dd></div><div><dt>Killua</dt><dd>His friends go all the way to his front door to bring him home. You go get your friend.</dd></div><div><dt>Kurapika</dt><dd>He carries a reminder of what matters to him. My silver necklace is inspired by his.</dd></div></dl>
 </section>
 
 <section id="resume" aria-labelledby="resumeT">
- <div class="top"><h2 id="resumeT">Résumé</h2><button class="btn" id="print" type="button">Print or save as PDF</button></div>
+ <div class="top"><h2 id="resumeT">Résumé</h2>
  <fieldset class="pick"><legend>What are you looking for?</legend>
   <label><input type="radio" name="want" value="all" checked><span>Everything</span></label><label><input type="radio" name="want" value="research"><span>Research</span></label><label><input type="radio" name="want" value="service"><span>Service</span></label><label><input type="radio" name="want" value="lead"><span>Leadership</span></label><label><input type="radio" name="want" value="sports"><span>Sports</span></label>
  </fieldset>
+ <button class="btn" id="print" type="button">Print or save as PDF</button></div>
  <p class="count" id="count" aria-live="polite"></p>
  <div class="sheet">
-  <div class="who"><strong>Prince Otegbulu</strong><span data-mail>github.com/princeote</span></div>
+  <div class="who"><strong>Prince Otegbulu</strong><span id="reach"><a href="https://github.com/princeote">github.com/princeote</a></span></div>
   <h3 data-k="all">Education</h3>
   <dl><div data-k="all"><dt>Class of 2028</dt><dd><b>California Academy of Mathematics and Science</b>College courses at Cal State Dominguez Hills: Chemistry 110 and Biology 121, each with lab.</dd></div></dl>
   <h3 data-k="research">Research</h3>
@@ -204,10 +199,24 @@
  </div>
 </section>
 
-<section id="contact" class="end dark" aria-labelledby="contactT">
+<section id="people" aria-labelledby="peopleT">
+ <div class="open">
+  <h2 id="peopleT">People</h2>
+  <div><p class="lead">I love meeting people. My favorite conversations start with somebody saying something ridiculous and end with us talking about what we want to do with our lives.</p>
+  <p>I’m Nigerian, and it’s one of the first things I want you to know about me.</p></div>
+ </div>
+ <div class="more">
+  <blockquote><p>“For to me, to live is Christ and to die is gain.”</p><footer>Philippians 1:21, NIV. A verse I keep coming back to.</footer></blockquote>
+  <div><h3>Four characters from Hunter&nbsp;×&nbsp;Hunter, my favorite show</h3>
+  <dl><div><dt>Leorio</dt><dd>My favorite. He wants to be a doctor. He isn’t the most talented, but he still makes it work.</dd></div><div><dt>Gon</dt><dd>He makes a friend pretty much everywhere he goes. I love meeting people too.</dd></div><div><dt>Killua</dt><dd>His friends go all the way to his front door to bring him home. You go get your friend.</dd></div><div><dt>Kurapika</dt><dd>He carries a reminder of what matters to him. My silver necklace is inspired by his.</dd></div></dl></div>
+ </div>
+</section>
+
+<section id="contact" aria-labelledby="contactT">
  <h2 id="contactT">Let’s talk.</h2>
- <p>If you’re working on something in neurology, molecular simulation or patient care, I’d like to hear about it.</p>
- <p class="go"><a class="btn bulb" id="write" hidden>Write to me</a><a class="btn plain" href="https://github.com/princeote" target="_blank" rel="noreferrer noopener">Find me on GitHub</a></p>
+ <p class="lead">If you’re working on something in neurology, molecular simulation or patient care, I’d like to hear about it.</p>
+ <p class="go"><a class="btn" id="write" hidden>Write to me</a><a class="btn plain" href="https://github.com/princeote" target="_blank" rel="noreferrer noopener">Find me on GitHub</a></p>
+ <p class="addr" id="addr" hidden></p>
 </section>
 </main>
 <script src="contact.js"></script>
