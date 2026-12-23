@@ -29,7 +29,7 @@
  <figure class="moment">
   <canvas id="chain" width="900" height="620" role="img" aria-label="A small chain of beads folding and unfolding"></canvas>
   <div class="trace"><canvas id="graph" width="900" height="170" aria-hidden="true"></canvas><input id="scrub" type="range" min="0" max="1" step="1" value="0" aria-label="Pick a moment in the simulation"></div>
-  <figcaption><strong id="when">Drag the graph.</strong> Every point on it is a moment, and the molecule jumps to it. <span>That’s something I worked on for real: in FastMDXplora, clicking a point on a chart opens the exact frame it came from. This one is a toy, worked out in your browser as you watch.</span></figcaption>
+  <figcaption><strong id="when">Drag the graph.</strong> Every point on it is a moment, and the molecule jumps to it. <span>I worked on this in FastMDXplora: click a point on a chart and it opens the exact frame it came from. This is a small version with a made-up molecule.</span></figcaption>
  </figure>
 </section>
 
@@ -66,7 +66,7 @@
    <figure>
     <ul class="legend"><li class="fast">Higher in fast progressors</li><li class="slow">Lower in fast progressors</li><li class="none">Didn’t make it</li></ul>
     <div id="volcano" class="plot"></div>
-    <div class="bars"><label>Smallest difference that counts <output id="dOut"></output><input id="dBar" type="range" min="0" max="1.1" step="0.05" value="0.8"></label><label>Luck I’ll put up with <output id="pOut"></output><input id="pBar" type="range" min="0" max="5" step="1" value="3"></label></div>
+    <div class="bars"><label>Smallest difference to keep <output id="dOut"></output><input id="dBar" type="range" min="0" max="1.1" step="0.05" value="0.8"></label><label>Cutoff for chance <output id="pOut"></output><input id="pBar" type="range" min="0" max="5" step="1" value="3"></label></div>
     <p class="said" id="passed" aria-live="polite"></p><button class="btn plain small" id="mine" type="button" hidden>Back to my settings</button>
     <details><summary>See the 22 as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="The 22 proteins"><table id="found"><thead><tr><th scope="col">Protein</th><th scope="col">Difference</th><th scope="col">p</th><th scope="col">Link with rate of decline</th><th scope="col">Used in</th></tr></thead><tbody></tbody></table></div><p class="fine">Difference is Cohen’s d, fast minus slow. The link is a Spearman correlation across all 43 people. All 793 are in <a href="https://github.com/princeote/als-csf-progression-biomarker-analysis/blob/main/results/PROTEIN_SCREENING_AUTHENTIC_793.csv" target="_blank" rel="noreferrer noopener">the full table on GitHub</a>.</p></details>
    </figure>
@@ -86,16 +86,16 @@
   <section class="doubt" aria-labelledby="doubtT">
    <h3 id="doubtT">Why I don’t fully trust these numbers yet</h3>
    <dl>
-    <div><dt>The proteins had already seen the answers</dt><dd>I picked them using all 32 fast and slow progressors, before holding anyone back from the model. So the scores are probably too good.</dd></div>
-    <div><dt>Thirty-two people isn’t many</dt><dd>With ten fast progressors, getting one more person right moves that score by ten points.</dd></div>
-    <div><dt>793 is a lot of chances to get lucky</dt><dd>When I corrected for asking that many questions at once, no protein passed. That’s why I call them candidates.</dd></div>
-    <div><dt>It looks back, not ahead</dt><dd>The groups describe how fast someone had already declined by that visit. Predicting what happens next is a harder question.</dd></div>
+    <div><dt>I picked the proteins with all the data</dt><dd>I chose them using all 32 fast and slow progressors, before holding anyone back from the model. So the scores are probably too good.</dd></div>
+    <div><dt>It’s a small group</dt><dd>With ten fast progressors, getting one more person right moves that score by ten points.</dd></div>
+    <div><dt>Testing 793 proteins finds some by luck</dt><dd>When I corrected for asking that many questions at once, no protein passed. That’s why I call them candidates.</dd></div>
+    <div><dt>It describes the past</dt><dd>The groups describe how fast someone had already declined by that visit. Predicting what happens next is a harder question.</dd></div>
    </dl>
    <p class="lead">What would settle it: a new group of people, the proteins fixed ahead of time, and a prediction made before the decline happens.</p>
   </section>
 
   <div class="split flip prizes">
-   <div><h3>What people made of it</h3>
+   <div><h3>Awards</h3>
    <ul class="won">
     <li><b>National finalist</b> Neuroscience Research Prize, American Academy of Neurology, 2026</li>
     <li><b>Finalist, honorable mention</b> Southern California BioGENEius Challenge, 2026</li>
@@ -130,9 +130,8 @@
    <li><b>A warning when a piece of protein gets moved</b>Tidying up the data could shift a whole chain without telling anyone.</li>
    <li><b>Distances that stay right when two chains share a name</b>One of them used to get dropped.</li>
   </ul>
-  <p class="fine">A labmate built the first dashboard, and mine grew from it. Dr. Aina runs the project and rebuilt parts of my work to fit, with me as co-author on those changes. I’m fourth author on the lab’s preprint. As of December 2026.</p></div>
+  <p class="fine">A labmate built the first dashboard, and mine grew from it. Dr. Aina runs the project and rebuilt parts of my work to fit, with me as co-author on those changes. I’m fourth author on the lab’s preprint.</p></div>
  </div>
- <div class="slides"><img src="images/slide-1.webp" width="620" height="827" loading="lazy" alt="Pink stained tissue under a microscope"><img src="images/slide-2.webp" width="620" height="719" loading="lazy" alt="Purple stained cells under a microscope"><p>Two slides I photographed through the microscope.</p></div>
 </section>
 
 <section id="service" class="dark" aria-labelledby="serviceT">
@@ -143,7 +142,7 @@
    <p>I’m a ProActive Caller with VITAS Healthcare. Every week I call people who are caring for someone in hospice and check in on them. So far that’s more than 150 hours.</p></div>
  </div>
  <div class="two">
-  <div><h3>Pulling up a chair</h3><p>At Clear View, I spend time with nursing home residents. We play cards, do puzzles or put a movie on.</p></div>
+  <div><h3>Clear View</h3><p>I spend time with nursing home residents. We play cards, do puzzles or put a movie on.</p></div>
   <div><h3>Fifty bags</h3><p>As outreach commissioner for Faith &amp; Fellowship, I led a drive that put together 50 donation bags for Long Beach Memorial Hospital.</p></div>
  </div>
 </section>
@@ -163,13 +162,13 @@
  <h2 id="peopleT">People</h2>
  <div class="split">
   <img src="images/huddle.webp" width="1300" height="955" loading="lazy" alt="Five teammates in black with their arms around each other">
-  <div><h3>My favorite part of all of it</h3><p>I love meeting people. My favorite conversations start with somebody saying something ridiculous and end with us talking about what we want to do with our lives.</p><p>I’m Nigerian, and it’s one of the first things I want you to know about me.</p></div>
+  <div><h3>Meeting people</h3><p>I love meeting people. My favorite conversations start with somebody saying something ridiculous and end with us talking about what we want to do with our lives.</p><p>I’m Nigerian, and it’s one of the first things I want you to know about me.</p></div>
  </div>
  <div class="two lift">
   <div><h3>Gardena Youth Commission</h3><p>Commissioner since 2025. I co-presented ideas for getting more teens to city events, and helped add mental health stations to the Boys to Men event.</p></div>
   <div><h3>STEM Research Club</h3><p>We’ve reached 40 members. As publicity officer I helped grow our following from 80 to 140, so more students could find their way into research.</p></div>
  </div>
- <dl class="sides"><div><dt>A line I keep coming back to</dt><dd>“For to me, to live is Christ and to die is gain.” <span>Philippians 1:21, NIV</span></dd></div></dl>
+ <dl class="sides"><div><dt>A verse I keep coming back to</dt><dd>“For to me, to live is Christ and to die is gain.” <span>Philippians 1:21, NIV</span></dd></div></dl>
  <h3 class="four">Four characters from Hunter × Hunter, my favorite show</h3>
  <dl class="sides"><div><dt>Leorio</dt><dd>My favorite. He wants to be a doctor. He isn’t the most talented, but he still makes it work.</dd></div><div><dt>Gon</dt><dd>He makes a friend pretty much everywhere he goes. I love meeting people too.</dd></div><div><dt>Killua</dt><dd>His friends go all the way to his front door to bring him home. You go get your friend.</dd></div><div><dt>Kurapika</dt><dd>He carries a reminder of what matters to him. My silver necklace is inspired by his.</dd></div></dl>
 </section>
