@@ -10,6 +10,7 @@
 <meta property="og:description" content="I help build software that shows how molecules move. Research, service, sports and my résumé.">
 <meta property="og:url" content="https://princeote.github.io/portfolio/"><meta property="og:image" content="https://princeote.github.io/portfolio/images/card.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<noscript><style>.lab,a[href="#lab"]{display:none}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#research">Skip to research</a>
@@ -24,12 +25,12 @@
  <div class="hello">
   <p class="lead">I help build software that shows how molecules move. One day I want to use that work to treat diseases of the brain.</p>
   <div><p>I’m a junior at the California Academy of Mathematics and Science and a 2026 national finalist for the Neuroscience Research Prize.</p>
-  <p class="go"><a class="btn" href="#short">The 30-second version</a><a class="btn plain" href="#resume">Résumé</a></p></div>
+  <p class="go"><a class="btn" href="#short">The 30-second version</a><a class="btn plain" href="resume/Prince_Otegbulu_Resume.pdf" download>Download résumé</a></p></div>
  </div>
  <figure class="moment">
   <div class="stage"><canvas id="chain" role="img" aria-label="A small chain of beads folding and unfolding above a line that shows how stretched out it is"></canvas>
    <div class="trace"><span aria-hidden="true">Stretched out</span><span aria-hidden="true">Folded up</span><input id="scrub" type="range" min="0" max="1" step="1" value="0" aria-label="Pick a moment in the simulation"></div></div>
-  <figcaption><button class="btn plain small" id="play" type="button" hidden>Pause</button><p><strong id="when">Drag the graph.</strong> Every point on it is a moment, and the molecule jumps to it. <span>I worked on this in FastMDXplora: click a point on a chart and it opens the exact frame it came from. This is a small version with a made-up molecule.</span></p></figcaption>
+  <figcaption><button class="btn plain small" id="play" type="button" hidden>Pause</button><p><strong id="when">Drag the graph.</strong> Every point on it is a moment, and the molecule jumps to it. <span>I worked on this in FastMDXplora: click a point on a chart and it opens the exact frame it came from. This molecule is made up. <a href="#lab">Try a real one.</a></span></p></figcaption>
  </figure>
 </section>
 
@@ -65,14 +66,15 @@
    <div class="words"><h3 id="screenT">I started with 793 proteins</h3>
     <p>Each dot is one. The further it sits from the middle, the bigger the difference between people who declined fast and people who declined slowly. The higher it sits, the harder it is to blame on luck.</p></div>
    <figure>
-    <ul class="legend"><li class="fast">Higher in fast progressors</li><li class="slow">Lower in fast progressors</li><li class="none">Didn’t make it</li></ul>
+    <div class="key"><ul class="legend"><li class="fast">Higher in fast progressors</li><li class="slow">Lower in fast progressors</li><li class="none">Didn’t make it</li></ul>
+    <div class="find" id="find" hidden><label for="seek">Find a protein</label><input id="seek" type="search" autocomplete="off" spellcheck="false" placeholder="Try SOD1" role="combobox" aria-expanded="false" aria-controls="hits" aria-autocomplete="list"><ul id="hits" role="listbox" aria-label="Proteins that match" hidden></ul><p id="seekSaid" aria-live="polite"></p></div></div>
     <div id="volcano" class="plot"><p>The chart needs JavaScript. <a href="https://github.com/princeote/als-csf-progression-biomarker-analysis/blob/main/results/PROTEIN_SCREENING_AUTHENTIC_793.csv">All 793 are in the full table on GitHub.</a></p></div>
     <div class="under">
      <div><div class="bars"><label for="dBar">Smallest difference to keep <output id="dOut"></output><input id="dBar" type="range" min="0" max="1.1" step="0.05" value="0.8"></label><label for="pBar">Cutoff for chance <output id="pOut"></output><input id="pBar" type="range" min="0" max="5" step="1" value="3"></label></div>
      <p class="said" id="passed" aria-live="polite"></p><button class="btn plain small" id="mine" type="button" hidden>Back to my settings</button></div>
      <p>If I could follow only one, it would be CHIT1. It has the biggest difference, the model ranked it first, and across all 43 people it rises with the exact rate of decline.</p>
     </div>
-    <details><summary>See the 22 as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="The 22 proteins"><table id="found"><thead><tr><th scope="col">Protein</th><th scope="col">Difference</th><th scope="col">p</th><th scope="col">Link with rate of decline</th><th scope="col">Used in</th></tr></thead><tbody></tbody></table></div><p class="fine">Difference is Cohen’s d, fast minus slow. The link is a Spearman correlation across all 43 people. All 793 are in <a href="https://github.com/princeote/als-csf-progression-biomarker-analysis/blob/main/results/PROTEIN_SCREENING_AUTHENTIC_793.csv" target="_blank" rel="noreferrer noopener">the full table on GitHub</a>.</p></details>
+    <details><summary>See the 22 as a table</summary><div class="scroll" tabindex="0" role="region" aria-label="The 22 proteins"><table id="found"><thead><tr><th scope="col">Protein</th><th scope="col">Difference</th><th scope="col">p</th><th scope="col">Link with rate of decline</th><th scope="col">Used in</th></tr></thead><tbody></tbody></table></div><p class="fine">Difference is Cohen’s d, fast minus slow. The link is a Spearman correlation across all 43 people. All 793 are in <a href="https://github.com/princeote/als-csf-progression-biomarker-analysis/blob/main/results/PROTEIN_SCREENING_AUTHENTIC_793.csv" target="_blank" rel="noreferrer noopener">the full table on GitHub</a>. The gene names are from <a href="https://www.uniprot.org" target="_blank" rel="noreferrer noopener">UniProt</a>.</p></details>
    </figure>
   </section>
 
@@ -96,7 +98,7 @@
    <p class="lead">What would settle it: a new group of people, the proteins fixed ahead of time, and a prediction made before the decline happens.</p>
   </section>
 
-  <div class="prizes">
+  <div class="prizes" id="awards">
    <img class="whole" src="images/suit.webp" width="900" height="1200" loading="lazy" alt="Prince in a grey suit on a red carpet, hands together, in front of a Los Angeles County Science and Engineering Fair backdrop">
    <div><h3>Awards</h3>
    <ul class="won">
@@ -110,6 +112,19 @@
 
  <article id="tool" class="tool">
   <h3 class="big">Making molecular simulations easier to explore</h3>
+  <figure class="film" id="trailer">
+   <div class="reel"><video id="film" width="1920" height="1080" poster="video/poster.webp" preload="none" playsinline controls aria-label="FastMDXplora trailer, 36 seconds"><source src="video/fastmdxplora.mp4" type="video/mp4" media="(max-width: 900px)"><source src="video/fastmdxplora.webm" type='video/webm; codecs="av01.0.12M.10, opus"' media="(min-resolution: 1.5dppx), (min-width: 2000px)"><source src="video/fastmdxplora.mp4" type="video/mp4"><a href="video/fastmdxplora.mp4">Download the trailer</a></video>
+    <button id="reelPlay" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.500v15l12.500-7.500z"/></svg><span>Watch the trailer</span> <small>36 seconds</small></button></div>
+   <figcaption>The screens are the real software, version 2.6.1. The molecule is a real simulation of a small protein called Trp-cage. The waiting is sped up.</figcaption>
+   <details><summary>Read what happens in it</summary><p>A protein turns on screen. Somebody types fastmdx in a terminal and the dashboard starts. They type 1L2Y, the code for Trp-cage, see the protein in its box, and press run. The simulation works out every atom, even the water, while the live charts fill in. Then it plays back. On one chart the line suddenly jumps, so they click it, and the line turns into the molecule the way it was at that moment. Last come the charts and the report the software made.</p></details>
+  </figure>
+  <section class="lab" id="lab" aria-labelledby="labT">
+   <div class="pair"><h3 id="labT">Now you try it</h3><p>This is the run from the trailer. The line shows how much the protein’s shape has changed since it started. Press any point on it to see the protein at that exact moment.</p></div>
+   <figure>
+    <div class="bench"><canvas id="real" role="img" aria-label="A small protein drawn as a ribbon, above a line that shows how much its shape has changed"></canvas><div class="trace"><span aria-hidden="true">Changed a lot</span><span aria-hidden="true">Same as the start</span><input id="moment" type="range" min="0" max="1999" step="1" value="389" aria-label="Pick a moment in the real simulation"></div></div>
+    <figcaption><button class="btn plain small" id="jump" type="button">Go to the jump</button><button class="btn plain small" id="roll" type="button">Play</button><p><strong id="moment-said">0.195 nanoseconds in</strong> <span id="moment-frame">Frame 389 of 2,000.</span> <span>The whole line is one nanosecond, a billionth of a second. Drag the protein to turn it.</span></p></figcaption>
+   </figure>
+  </section>
   <div class="pair">
    <div>
     <p>FastMDXplora is open-source software that sets up, runs and analyzes simulations of how proteins move. I’m a research assistant on it with Dr. Aina in the AAI Research Lab at Cal State Dominguez Hills.</p>
@@ -118,14 +133,14 @@
    </div>
    <img src="images/talk.webp" width="1206" height="804" loading="lazy" alt="Prince with a laptop, listening while a professor explains something">
   </div>
-  <figure class="shot"><picture><source media="(max-width:700px)" srcset="images/viewer-small.webp" width="960" height="820"><img src="images/viewer.webp" width="1592" height="1093" loading="lazy" alt="The FastMDXplora viewer. A protein drawn as balls and sticks fills the middle, with playback controls under it and details about the atom you clicked beside it."></picture><figcaption>The viewer in my October build, playing a small protein called 1L2Y.</figcaption></figure>
   <div class="built">
    <div><h3>What I built that’s in the software today</h3>
    <ul class="did">
-    <li><b>Start a simulation without typing a command</b>Fill in a form, it checks your settings, and you press start.</li>
-    <li><b>Watch the molecule move</b>A 3D viewer with play, pause and a slider, even while the simulation is still running.</li>
-    <li><b>Go from a chart to the exact moment</b>Click a strange-looking point, and the molecule opens the way it was right then.</li>
-    <li><b>Look closer at part of a chart</b>Zoom into a stretch of time, save just that piece, or step through it with only a keyboard.</li>
+    <li data-from="22" data-to="28"><b>Go from a chart to the exact moment</b>Click a strange-looking point, and the molecule opens the way it was right then.</li>
+    <li data-from="7" data-to="12"><b>Start a simulation without typing a command</b>Fill in a form, it checks your settings, and you press start.</li>
+    <li data-from="16" data-to="22"><b>Watch the molecule move</b>A 3D viewer with play, pause and a slider, even while the simulation is still running.</li>
+    <li data-from="4" data-to="7"><b>Open it with one word</b>Type fastmdx and the dashboard starts. I also redesigned the start-up screen, and its purple and its layout are still there.</li>
+    <li><b>Look closer at part of a chart</b>Type a start and an end time to fill the chart with just that stretch, or step through it with only a keyboard.</li>
     <li><b>Leave yourself a note</b>Save what you’re looking at with a note on it, and come back to the same view later.</li>
    </ul></div>
    <div><h3>Built, and waiting for the team to review</h3>
@@ -145,7 +160,7 @@
   <div><h3 class="big">One loop is one hour</h3>
   <p class="lead">I’m a ProActive Caller with VITAS Healthcare. Every week I call about 40 hospice patients and caregivers, check in on them, and tell the staff what they need. So far that’s more than 150 hours.</p></div>
  </div>
- <div id="cord" role="img" aria-label="A phone cord with one hundred and fifty loops, one for each hour"></div>
+ <div id="cord" role="img" aria-label="A phone cord with one hundred and fifty loops, one for each hour"></div><p id="hour" aria-hidden="true" hidden></p>
  <div class="acts">
   <div><h3>Fifty bags</h3><p>As outreach commissioner for Faith &amp; Fellowship, I led a drive that put together 50 donation bags for Long Beach Memorial Hospital.</p></div>
   <div><h3>Clear View</h3><p>Clear View is a memory care home for older adults, many of them living with dementia. On Saturdays I lead exercises and do puzzles with residents one-on-one. Some days we play cards or put a movie on.</p></div>
@@ -172,30 +187,30 @@
  <fieldset class="pick"><legend>What are you looking for?</legend>
   <label><input type="radio" name="want" value="all" checked><span>Everything</span></label><label><input type="radio" name="want" value="research"><span>Research</span></label><label><input type="radio" name="want" value="service"><span>Service</span></label><label><input type="radio" name="want" value="lead"><span>Leadership</span></label><label><input type="radio" name="want" value="sports"><span>Sports</span></label>
  </fieldset>
- <button class="btn" id="print" type="button">Print or save as PDF</button></div>
+ <div class="get"><a class="btn" id="pdf" href="resume/Prince_Otegbulu_Resume.pdf" download>Download résumé</a><p class="fine" id="fresh">PDF, one page</p></div></div>
  <p class="count" id="count" aria-live="polite"></p>
  <div class="sheet">
   <div class="who"><strong>Prince Otegbulu</strong><span id="reach"><a href="https://github.com/princeote">github.com/princeote</a></span></div>
   <h3 data-k="all">Education</h3>
-  <dl><div data-k="all"><dt>Class of 2028</dt><dd><b>California Academy of Mathematics and Science</b>College courses at Cal State Dominguez Hills: Chemistry 110 and Biology 121, each with lab.</dd></div></dl>
+  <dl><div data-k="all"><dt>Class of 2028</dt><dd><b>California Academy of Mathematics and Science</b>College courses at Cal State Dominguez Hills: Chemistry 110, and Biology 120 with lab.</dd></div></dl>
   <h3 data-k="research">Research</h3>
-  <dl><div data-k="research"><dt>May 2026 to now</dt><dd><b>Research assistant, AAI Research Lab, Cal State Dominguez Hills</b>Work with Dr. Aina on FastMDXplora, open-source software for molecular dynamics simulations. Built its first simulation launcher and interactive 3D viewer, and a way to open the exact moment behind a point on a chart. Fourth author on the lab’s preprint.</dd></div>
-   <div data-k="research"><dt>2025 to 2026</dt><dd><b>Independent project on ALS progression</b>Compared proteins in the spinal fluid of people whose ALS progressed fast and slowly. The code and results are public.</dd></div></dl>
+  <dl><div data-k="research"><dt>May 2026 to now</dt><dd><b><a href="#tool">Research assistant, AAI Research Lab, Cal State Dominguez Hills</a></b>Work with Dr. Aina on FastMDXplora, open-source software for molecular dynamics simulations. Built its first simulation launcher and interactive 3D viewer, and a way to open the exact moment behind a point on a chart. Fourth author on the lab’s preprint.</dd></div>
+   <div data-k="research"><dt>2025 to 2026</dt><dd><b><a href="#als">Independent project on ALS progression</a></b>Compared proteins in the spinal fluid of people whose ALS progressed fast and slowly. The code and results are public.</dd></div></dl>
   <h3 data-k="research">Recognition</h3>
-  <dl><div data-k="research"><dt>2026</dt><dd><b>National finalist, Neuroscience Research Prize</b>American Academy of Neurology</dd></div>
-   <div data-k="research"><dt>2026</dt><dd><b>Finalist and honorable mention</b>Southern California BioGENEius Challenge. One of 6 awards among 159 regional projects.</dd></div>
-   <div data-k="research"><dt>2026</dt><dd><b>Second place, Applied Computer Science, Life Sciences</b>Los Angeles County Science and Engineering Fair. Office of Naval Research special award. Advanced to the California Science and Engineering Fair.</dd></div></dl>
+  <dl><div data-k="research"><dt>2026</dt><dd><b><a href="#awards">National finalist, Neuroscience Research Prize</a></b>American Academy of Neurology</dd></div>
+   <div data-k="research"><dt>2026</dt><dd><b><a href="#awards">Finalist and honorable mention</a></b>Southern California BioGENEius Challenge. One of 6 awards among 159 regional projects.</dd></div>
+   <div data-k="research"><dt>2026</dt><dd><b><a href="#awards">Second place, Applied Computer Science, Life Sciences</a></b>Los Angeles County Science and Engineering Fair. Office of Naval Research special award. Advanced to the California Science and Engineering Fair.</dd></div></dl>
   <h3 data-k="service">Service</h3>
-  <dl><div data-k="service"><dt>150+ hours</dt><dd><b>ProActive Caller, VITAS Healthcare</b>Call about 40 hospice patients and caregivers every week and tell staff what they need. Since September 2025.</dd></div>
-   <div data-k="service"><dt>2026 to now</dt><dd><b>Volunteer, Clear View memory care home</b>Lead Saturday exercises and one-on-one puzzles with residents, many of whom have dementia.</dd></div>
-   <div data-k="service lead"><dt>2026 to now</dt><dd><b>Outreach commissioner, Faith &amp; Fellowship</b>Led a drive that put together 50 donation bags for Long Beach Memorial Hospital.</dd></div></dl>
+  <dl><div data-k="service"><dt>150+ hours</dt><dd><b><a href="#service">ProActive Caller, VITAS Healthcare</a></b>Call about 40 hospice patients and caregivers every week and tell staff what they need. Since September 2025.</dd></div>
+   <div data-k="service"><dt>2026 to now</dt><dd><b><a href="#service">Volunteer, Clear View memory care home</a></b>Lead Saturday exercises and one-on-one puzzles with residents, many of whom have dementia.</dd></div>
+   <div data-k="service lead"><dt>2026 to now</dt><dd><b><a href="#service">Outreach commissioner, Faith &amp; Fellowship</a></b>Led a drive that put together 50 donation bags for Long Beach Memorial Hospital.</dd></div></dl>
   <h3 data-k="lead">Leadership</h3>
-  <dl><div data-k="lead service"><dt>2025 to now</dt><dd><b>Gardena Youth Commissioner</b>Co-presented ideas to increase teen turnout and helped add mental health stations to the Boys to Men event.</dd></div>
-   <div data-k="lead research"><dt>2026 to now</dt><dd><b>Publicity officer, STEM Research Club</b>40 members. Helped grow its following from 80 to 140.</dd></div>
-   <div data-k="lead sports"><dt>2025 to now</dt><dd><b>Captain, CAMS basketball</b>Started the team’s first fundraiser, which has raised about $1,000 over two years.</dd></div></dl>
+  <dl><div data-k="lead service"><dt>2025 to now</dt><dd><b><a href="#service">Gardena Youth Commissioner</a></b>Co-presented ideas to increase teen turnout and helped add mental health stations to the Boys to Men event.</dd></div>
+   <div data-k="lead research"><dt>2026 to now</dt><dd><b><a href="#service">Publicity officer, STEM Research Club</a></b>40 members. Helped grow its following from 80 to 140.</dd></div>
+   <div data-k="lead sports"><dt>2025 to now</dt><dd><b><a href="#sports">Captain, CAMS basketball</a></b>Started the team’s first fundraiser, which has raised about $1,000 over two years.</dd></div></dl>
   <h3 data-k="sports">Sports</h3>
-  <dl><div data-k="sports"><dt>2026</dt><dd><b>All-Coastal League First Team</b>Basketball and volleyball.</dd></div>
-   <div data-k="sports"><dt>2024–25</dt><dd><b>CIF Southern Section Division 9 champions, volleyball</b>Coastal League champions the same season.</dd></div></dl>
+  <dl><div data-k="sports"><dt>2026</dt><dd><b><a href="#sports">All-Coastal League First Team</a></b>Basketball and volleyball.</dd></div>
+   <div data-k="sports"><dt>2024–25</dt><dd><b><a href="#sports">CIF Southern Section Division 9 champions, volleyball</a></b>Coastal League champions the same season.</dd></div></dl>
  </div>
 </section>
 
@@ -216,10 +231,11 @@
  <h2 id="contactT">Let’s talk.</h2>
  <p class="lead">If you’re working on something in neurology, molecular simulation or patient care, I’d like to hear about it.</p>
  <p class="go"><a class="btn" id="write" hidden>Write to me</a><a class="btn plain" href="https://github.com/princeote" target="_blank" rel="noreferrer noopener">Find me on GitHub</a></p>
- <p class="addr" id="addr" hidden></p>
+ <p class="addr" id="addr" hidden><span id="mail"></span> <button class="copy" id="copy" type="button">Copy</button></p>
 </section>
 </main>
 <script src="contact.js"></script>
+<script src="resume/about.js"></script>
 <script src="als.js"></script>
 <script src="site.js"></script>
 </body>
